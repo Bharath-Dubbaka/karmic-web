@@ -1,0 +1,29 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap");
+
+/* Or use a local font file */
+@font-face {
+   font-family: "Haffer SQ";
+   src: url("/path-to-your-font/HafferSQ.woff2") format("woff2");
+   font-weight: normal;
+   font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+   .animate-scroll {
+      animation: scroll var(--animation-duration, 40s)
+         var(--animation-direction, forwards) linear infinite;
+   }
+
+   @keyframes scroll {
+      from {
+         transform: translateX(0);
+      }
+      to {
+         transform: translateX(calc(-50% - 0.5rem));
+      }
+   }
+}

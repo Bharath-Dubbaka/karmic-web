@@ -5,12 +5,12 @@ const Footer = () => {
    return (
       <footer className="bg-gray-50 dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700">
          <div className="w-full mx-auto px-4 sm:px-6 lg:px-8 py-12">
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-8  pl-20">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pl-0 md:pl-10">
                {/* Company Info */}
                <div className="md:col-span-1">
                   <div className="flex items-center mb-4">
                      <span className="text-2xl font-bold text-gray-900 dark:text-white">
-                        karmi<span className="text-orange-500">c</span>
+                        karmi<span className="text-orange-500">k</span>
                      </span>
                   </div>
                   <p className="text-gray-600 dark:text-gray-400 mb-4">
@@ -28,7 +28,7 @@ const Footer = () => {
                      <div className="flex">
                         <input
                            type="email"
-                           placeholder="johndoe@karmic.ai"
+                           placeholder="johndoe@karmik.net"
                            className="flex-1 px-4 py-2 bg-white dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-l-full focus:outline-none focus:ring-2 focus:ring-gray-900 dark:focus:ring-orange-500 focus:border-transparent text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400"
                         />
                         <button className="bg-gray-900 dark:bg-gray-900 text-white px-6 py-2 rounded-r-full hover:bg-gray-800 dark:hover:bg-black transition-colors">
@@ -133,7 +133,7 @@ const Footer = () => {
                            to="/about"
                            className="text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white underline transition-colors"
                         >
-                           About Karmic
+                           About Karmik
                         </Link>
                      </li>
                      <li>
@@ -253,7 +253,7 @@ const Footer = () => {
                </div>
 
                {/* Additional Links Column */}
-               <div>
+               {/* <div>
                   <h3 className="text-gray-900 dark:text-white font-semibold mb-4">
                      Resources
                   </h3>
@@ -307,13 +307,13 @@ const Footer = () => {
                         </a>
                      </li>
                   </ul>
-               </div>
+               </div> */}
             </div>
 
             {/* Bottom Footer */}
             <div className="mt-12 pt-8 border-t border-gray-200 dark:border-gray-700 flex flex-col md:flex-row justify-between items-center">
                <p className="text-gray-500 dark:text-gray-400 text-sm">
-                  © 2025 Karmic Technologies Private Limited, All rights
+                  © 2025 Karmik Technologies Private Limited, All rights
                   reserved
                </p>
                <div className="flex space-x-6 mt-4 md:mt-0">

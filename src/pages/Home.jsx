@@ -3,10 +3,13 @@ import Howitworks from "./HowItWorks"; // Update path
 import { InfiniteMovingCards } from "@/components/ui/infinite-moving-cards";
 // import Testimonials from "@/components/ui/TestimonialsSection";
 import Hero from "@/components/Hero";
+import { TimelineDemo } from "@/components/ui/timeline";
+import Contact from "./Contact";
+import Contactus from "@/components/Contactus";
 
 export function InfiniteMovingCardsDemo() {
    return (
-      <div className="h-[40rem] rounded-md flex flex-col antialiased bg-white dark:bg-black dark:bg-grid-white/[0.05] items-center justify-center relative overflow-hidden">
+      <div className="h-[30rem] rounded-md flex flex-col antialiased bg-white dark:bg-black dark:bg-grid-white/[0.05] items-center justify-center relative overflow-hidden">
          <InfiniteMovingCards
             items={testimonials}
             direction="right"
@@ -46,10 +49,11 @@ const testimonials = [
 export default function Home() {
    return (
       <div className="bg-gray-900 text-white">
-         <div className="bg-gradient-to-br from-orange-50 via-yellow-50 to-green-50 overflow-hidden">
+         <div className=" overflow-hidden">
             <Hero />
+            <TimelineDemo />
             <InfiniteMovingCardsDemo />
-
+            <Contactus />
             {/* <EnhancedMenuSystem /> */}
             {/* <Howitworks /> */}
             {/* <Testimonials /> */}
